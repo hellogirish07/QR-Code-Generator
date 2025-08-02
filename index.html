@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QRQuick - QR Code Generator</title>
+    <link rel="stylesheet" href="style.css" class="css">
+    <script src="https://cdn.jsdelivr.net/npm/qr-code-styling@1.5.0/lib/qr-code-styling.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">QRQuick</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="main-section">
+        <div class="main-container">
+            <!-- Left Controls -->
+            <div class="controls-section">
+                <h1 class="main-title">Generate Your QR Code</h1>
+                <p class="main-subtitle">Create stylish QR codes for your links, text, or any information. Customize colors and download instantly!</p>
+                
+                <div class="input-group">
+                    <input type="text" id="qrText" placeholder="Enter text or URL" class="text-input" />
+                </div>
+                
+                <div class="color-controls">
+                    <div class="color-group">
+                        <label for="colorDark" class="color-label">QR Color</label>
+                        <select id="colorDark" class="color-select">
+                            <option value="#000000">Black</option>
+                            <option value="#1D4ED8">Blue</option>
+                            <option value="#DC2626">Red</option>
+                            <option value="#16A34A">Green</option>
+                        </select>
+                    </div>
+                    <div class="color-group">
+                        <label for="colorLight" class="color-label">Background</label>
+                        <select id="colorLight" class="color-select">
+                            <option value="#ffffff">White</option>
+                            <option value="#F3F4F6">Gray</option>
+                            <option value="#E0F2FE">Blue Light</option>
+                            <option value="#FEF9C3">Yellow</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right QR Preview -->
+            <div class="qr-section">
+                <h2 class="preview-title">Preview</h2>
+                <div id="qrcode" class="qr-container"></div>
+                <div class="download-buttons">
+                    <button id="downloadPngBtn" class="btn btn-primary">Download PNG</button>
+                    <button id="downloadSvgBtn" class="btn btn-secondary">Download SVG</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <h2 class="about-title">About QRQuick</h2>
+            <p class="about-description">QRQuick is a modern, free, and easy-to-use QR code generator. Instantly create QR codes for your links, text, or any information. No registration required, fully customizable, and privacy-friendly.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3 class="feature-title blue">Fast & Free</h3>
+                    <p class="feature-description">Generate unlimited QR codes instantly, at no cost.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title purple">Customizable</h3>
+                    <p class="feature-description">Choose your favorite colors and styles for a unique QR code.</p>
+                </div>
+                <div class="feature-card">
+                    <h3 class="feature-title pink">No Registration</h3>
+                    <p class="feature-description">No sign-up, no hassle. Your data stays private.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-text">
+                <p>&copy; 2024 QRQuick. All rights reserved.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#contact">Support</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
